@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "day": 102,
+ "updated": "2026-12-08",
+ "day": 103,
  "start": "2026-08-28",
  "videos": [
   {
@@ -1751,15 +1751,28 @@
    "views": 917,
    "yt": "aQ-rgGYm2J8",
    "title": "出前アプリの住所、AIで見られた。",
-   "blurb": "",
+   "blurb": "出前アプリのドアダッシュに、AIの道具で入り込んだ者が利用者の住所や電話番号を見た。",
    "hours": 15,
    "rate": 62.4,
    "voice": "合成音声",
    "tt": 0,
    "ig": 0
+  },
+  {
+   "id": "SK151",
+   "date": "2026-12-08",
+   "views": 0,
+   "yt": "fAUM1J1dXgw",
+   "title": "AIの作業場が、丸ごと消えた。",
+   "blurb": "",
+   "hours": 0,
+   "rate": null,
+   "voice": "合成音声",
+   "tt": 0,
+   "ig": 0
   }
  ],
- "posted": 135,
+ "posted": 136,
  "total_views": 104163,
  "subs": 27,
  "subs_goal": 1000,
@@ -1940,7 +1953,7 @@
  "sales": 1000,
  "fixed": 12280,
  "tomorrow": {
-  "title": "AIの作業場が、丸ごと消えた。",
+  "title": "AIの試験で、暗号に弱点。",
   "at": "明日"
  },
  "changes": [
@@ -2121,14 +2134,14 @@
   "left": 2
  },
  "hp_total": 170,
- "hp_week": 0,
+ "hp_week": 1,
  "hp_go": {
   "coconala": 0,
   "note": 0,
   "youtube": 0
  },
  "hp_since": "2026-09-25",
- "hp_as_of": "2026-12-07 21:42",
+ "hp_as_of": "2026-12-08 21:42",
  "map": {
   "as_of": "2026-12-06",
   "from": "2026-11-30",
