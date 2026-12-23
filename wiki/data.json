@@ -2,7 +2,7 @@
  "version": 2,
  "title": "AIニュースのその後",
  "lead": "ショートで扱ったニュースの、その後の経過を1枚ずつ追っています。毎晩AIが続報を探して書き足します。",
- "last_updated": "2026-12-22T21:42:28+09:00",
+ "last_updated": "2026-12-23T21:42:25+09:00",
  "rules": "要約は自分の言葉で1件70字以内。本文の転載はしない。有料・会員限定で本文が開けない記事は載せない。出典リンクを必ず付ける。どちらが正しいかは書かない。",
  "topics": [
   {
@@ -25,7 +25,7 @@
     "同じ種類の事故が出るか"
    ],
    "related": [],
-   "updated_at": "2026-12-22T21:42:28+09:00",
+   "updated_at": "2026-12-23T21:42:25+09:00",
    "entries": [
     {
      "date": "2026-08-30",
@@ -79,14 +79,13 @@
     "オープンAI エージェント 不正アクセス"
    ],
    "next": [
-    "オーストラリアの調査（政府のタスクフォース）の結論",
     "オープンAIが作る独立の検証チームの報告（2026年末まで）",
     "カリフォルニア州の調べと、訴えの行方"
    ],
    "related": [
     "gpt6-astra"
    ],
-   "updated_at": "2026-12-22T21:42:28+09:00",
+   "updated_at": "2026-12-23T21:42:25+09:00",
    "entries": [
     {
      "date": "2026-06-18",
@@ -267,6 +266,16 @@
        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
       }
      ]
+    },
+    {
+     "date": "2026-11-20",
+     "text": "豪政府が調査の全文を公表。人の意図が無く今の法律で刑事の責任は問いにくいとし、連絡の遅れも指摘した（オーストラリア政府）。",
+     "src": [
+      {
+       "name": "The Nightly",
+       "url": "https://thenightly.com.au/society/technology/report-into-openais-medicare-hack-finds-prosecution-gaps-inadequate-disclosures-and-escalation-failures-c-23189335"
+      }
+     ]
     }
    ]
   },
@@ -294,7 +303,7 @@
     "pace-frontier",
     "openai-agent-breach"
    ],
-   "updated_at": "2026-12-22T21:42:28+09:00",
+   "updated_at": "2026-12-23T21:42:25+09:00",
    "entries": [
     {
      "date": "2026-09-03",
@@ -422,7 +431,7 @@
    "related": [
     "gpt6-astra"
    ],
-   "updated_at": "2026-12-22T21:42:28+09:00",
+   "updated_at": "2026-12-23T21:42:25+09:00",
    "entries": [
     {
      "date": "2026-09-09",
@@ -557,6 +566,26 @@
        "url": "https://abc11.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/"
       }
      ]
+    },
+    {
+     "date": "2026-11-30",
+     "text": "アンソロピックのCEOが、次のモデルの事前学習を11月から1月以降へ、6週間以上遅らせると公表。安全対策を強める時間に充てる。",
+     "src": [
+      {
+       "name": "Dario Amodei（本人のサイト）",
+       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "text": "米政府の特別チームが18ページの文書を公表。AIがからむ不正にも、今ある法律を厳しく使うよう各省庁に求めた。",
+     "src": [
+      {
+       "name": "GovInfoSecurity",
+       "url": "https://www.govinfosecurity.com/white-house-ai-memo-leaves-intent-question-to-prosecutors-a-33791"
+      }
+     ]
     }
    ]
   },
@@ -577,7 +606,7 @@
     "日本で使えるようになるか（10/5時点では使えない）"
    ],
    "related": [],
-   "updated_at": "2026-12-22T21:42:28+09:00",
+   "updated_at": "2026-12-23T21:42:25+09:00",
    "entries": [
     {
      "date": "2026-09-08",
@@ -656,6 +685,16 @@
       {
        "name": "TechCrunch",
        "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "text": "メタがミューズを米国の外にも広げ始めたと発表。国名は挙げていない。会話は広告の仕組みに渡さないと説明した。",
+     "src": [
+      {
+       "name": "Meta",
+       "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/"
       }
      ]
     }
