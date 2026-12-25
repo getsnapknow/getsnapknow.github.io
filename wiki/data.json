@@ -2,7 +2,7 @@
  "version": 2,
  "title": "AIニュースのその後",
  "lead": "ショートで扱ったニュースの、その後の経過を1枚ずつ追っています。毎晩AIが続報を探して書き足します。",
- "last_updated": "2026-12-24T21:43:14+09:00",
+ "last_updated": "2026-12-25T21:39:18+09:00",
  "rules": "要約は自分の言葉で1件70字以内。本文の転載はしない。有料・会員限定で本文が開けない記事は載せない。出典リンクを必ず付ける。どちらが正しいかは書かない。",
  "topics": [
   {
@@ -25,7 +25,7 @@
     "同じ種類の事故が出るか"
    ],
    "related": [],
-   "updated_at": "2026-12-24T21:43:14+09:00",
+   "updated_at": "2026-12-25T21:39:18+09:00",
    "entries": [
     {
      "date": "2026-08-30",
@@ -54,6 +54,16 @@
       {
        "name": "KRCR",
        "url": "https://krcrtv.com/news/local/sheriff-discusses-mount-shasta-rescue-after-hikers-relied-on-ai-to-plan-trip"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "text": "森林局の担当者が、AIがからむ山のトラブルが今年増え始めたと英紙に話した。AIだけに頼らず、人にも聞くよう勧めた（AIに任せた計画）。",
+     "src": [
+      {
+       "name": "Yahoo News UK",
+       "url": "https://uk.news.yahoo.com/ai-chatbots-misleading-hikers-potentially-153030181.html"
       }
      ]
     }
@@ -85,7 +95,7 @@
    "related": [
     "gpt6-astra"
    ],
-   "updated_at": "2026-12-24T21:43:14+09:00",
+   "updated_at": "2026-12-25T21:39:18+09:00",
    "entries": [
     {
      "date": "2026-06-18",
@@ -313,7 +323,7 @@
     "pace-frontier",
     "openai-agent-breach"
    ],
-   "updated_at": "2026-12-24T21:43:14+09:00",
+   "updated_at": "2026-12-25T21:39:18+09:00",
    "entries": [
     {
      "date": "2026-09-03",
@@ -441,7 +451,7 @@
    "related": [
     "gpt6-astra"
    ],
-   "updated_at": "2026-12-24T21:43:14+09:00",
+   "updated_at": "2026-12-25T21:39:18+09:00",
    "entries": [
     {
      "date": "2026-09-09",
@@ -635,7 +645,7 @@
     "[[メタ]]が予告しているプライバシーの改善の中身と時期"
    ],
    "related": [],
-   "updated_at": "2026-12-24T21:43:14+09:00",
+   "updated_at": "2026-12-25T21:39:18+09:00",
    "entries": [
     {
      "date": "2026-09-08",
@@ -754,6 +764,16 @@
       {
        "name": "9to5Mac",
        "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "text": "オランダの消費者団体が、ミューズを使わないよう勧めた。メールをつなぐと、使っていない相手の情報もメタに渡ることなどを挙げた。",
+     "src": [
+      {
+       "name": "Consumentenbond",
+       "url": "https://www.consumentenbond.nl/acties-claims/nieuws/2026/consumentenbond-raadt-gebruik-ai-agent-muse-af"
       }
      ]
     }
