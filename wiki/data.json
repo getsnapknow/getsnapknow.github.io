@@ -2,7 +2,7 @@
  "version": 2,
  "title": "AIニュースのその後",
  "lead": "ショートで扱ったニュースの、その後の経過を1枚ずつ追っています。毎晩AIが続報を探して書き足します。",
- "last_updated": "2026-12-26T21:44:34+09:00",
+ "last_updated": "2026-12-27T21:42:00+09:00",
  "rules": "要約は自分の言葉で1件70字以内。本文の転載はしない。有料・会員限定で本文が開けない記事は載せない。出典リンクを必ず付ける。どちらが正しいかは書かない。",
  "topics": [
   {
@@ -25,7 +25,7 @@
     "同じ種類の事故が出るか"
    ],
    "related": [],
-   "updated_at": "2026-12-26T21:44:34+09:00",
+   "updated_at": "2026-12-27T21:42:00+09:00",
    "entries": [
     {
      "date": "2026-08-30",
@@ -95,7 +95,7 @@
    "related": [
     "gpt6-astra"
    ],
-   "updated_at": "2026-12-26T21:44:34+09:00",
+   "updated_at": "2026-12-27T21:42:00+09:00",
    "entries": [
     {
      "date": "2026-06-18",
@@ -333,7 +333,7 @@
     "pace-frontier",
     "openai-agent-breach"
    ],
-   "updated_at": "2026-12-26T21:44:34+09:00",
+   "updated_at": "2026-12-27T21:42:00+09:00",
    "entries": [
     {
      "date": "2026-09-03",
@@ -461,7 +461,7 @@
    "related": [
     "gpt6-astra"
    ],
-   "updated_at": "2026-12-26T21:44:34+09:00",
+   "updated_at": "2026-12-27T21:42:00+09:00",
    "entries": [
     {
      "date": "2026-09-09",
@@ -665,7 +665,7 @@
     "[[メタ]]が予告しているプライバシーの改善の中身と時期"
    ],
    "related": [],
-   "updated_at": "2026-12-26T21:44:34+09:00",
+   "updated_at": "2026-12-27T21:42:00+09:00",
    "entries": [
     {
      "date": "2026-09-08",
@@ -804,6 +804,36 @@
       {
        "name": "Bitdefender",
        "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "text": "モンタナ州の司法長官が中心となり、複数の州がメタのミューズの調査を開始。使っていない人の情報まで集めていないかなどを見る。",
+     "src": [
+      {
+       "name": "NBC Montana",
+       "url": "https://nbcmontana.com/news/local/knudsen-leads-multi-state-probe-into-metas-muse-ai-over-data-privacy-concerns"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "text": "メタがEUでミューズの提供を開始。18歳以上が対象で、メールの送信や買い物の前には本人の承認を求めるとした。",
+     "src": [
+      {
+       "name": "Let's Data Science",
+       "url": "https://letsdatascience.com/news/meta-launches-muse-personal-ai-agent-in-the-eu-e2405355"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "text": "フロリダ州の司法長官が、ミューズの件でメタに召喚状を出したと公表。メタは安全を優先しており、説明していくとした。",
+     "src": [
+      {
+       "name": "TNW",
+       "url": "https://thenextweb.com/news/florida-meta-muse-privacy-subpoena"
       }
      ]
     }
