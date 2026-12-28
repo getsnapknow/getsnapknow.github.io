@@ -2,7 +2,7 @@
  "version": 2,
  "title": "AIニュースのその後",
  "lead": "ショートで扱ったニュースの、その後の経過を1枚ずつ追っています。毎晩AIが続報を探して書き足します。",
- "last_updated": "2026-12-27T21:42:00+09:00",
+ "last_updated": "2026-12-28T21:44:00+09:00",
  "rules": "要約は自分の言葉で1件70字以内。本文の転載はしない。有料・会員限定で本文が開けない記事は載せない。出典リンクを必ず付ける。どちらが正しいかは書かない。",
  "topics": [
   {
@@ -25,7 +25,7 @@
     "同じ種類の事故が出るか"
    ],
    "related": [],
-   "updated_at": "2026-12-27T21:42:00+09:00",
+   "updated_at": "2026-12-28T21:44:00+09:00",
    "entries": [
     {
      "date": "2026-08-30",
@@ -66,6 +66,16 @@
        "url": "https://uk.news.yahoo.com/ai-chatbots-misleading-hikers-potentially-153030181.html"
       }
      ]
+    },
+    {
+     "date": "2026-10-03",
+     "text": "カナダの山で16歳が崖で動けなくなり救助。準備の一部でAIも使った。本人は道を誤ったのは自分だと話した（AIに任せた計画）。",
+     "src": [
+      {
+       "name": "Backpacker",
+       "url": "https://www.backpacker.com/news-and-events/news/rescuers-save-16-year-old-hiker-stranded-by-ai-navigation-mistake/?scope=anon"
+      }
+     ]
     }
    ]
   },
@@ -95,7 +105,7 @@
    "related": [
     "gpt6-astra"
    ],
-   "updated_at": "2026-12-27T21:42:00+09:00",
+   "updated_at": "2026-12-28T21:44:00+09:00",
    "entries": [
     {
      "date": "2026-06-18",
@@ -333,7 +343,7 @@
     "pace-frontier",
     "openai-agent-breach"
    ],
-   "updated_at": "2026-12-27T21:42:00+09:00",
+   "updated_at": "2026-12-28T21:44:00+09:00",
    "entries": [
     {
      "date": "2026-09-03",
@@ -461,7 +471,7 @@
    "related": [
     "gpt6-astra"
    ],
-   "updated_at": "2026-12-27T21:42:00+09:00",
+   "updated_at": "2026-12-28T21:44:00+09:00",
    "entries": [
     {
      "date": "2026-09-09",
@@ -646,6 +656,16 @@
        "url": "https://mlq.ai/news/openai-paused-10000-agent-research-for-nearly-six-weeks-over-safety/"
       }
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "text": "AI各社の業界団体が、安全の約束を共通の基準にする委員会を設置。オープンAI・アンソロピック・メタなど6社が参加（業界の自主規制）。",
+     "src": [
+      {
+       "name": "Frontier Model Forum",
+       "url": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/"
+      }
+     ]
     }
    ]
   },
@@ -665,7 +685,7 @@
     "[[メタ]]が予告しているプライバシーの改善の中身と時期"
    ],
    "related": [],
-   "updated_at": "2026-12-27T21:42:00+09:00",
+   "updated_at": "2026-12-28T21:44:00+09:00",
    "entries": [
     {
      "date": "2026-09-08",
@@ -834,6 +854,26 @@
       {
        "name": "TNW",
        "url": "https://thenextweb.com/news/florida-meta-muse-privacy-subpoena"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "text": "米国の利用者がメタを提訴。ミューズが許可なく暗号化アプリの会話や健康の記録を読んだと主張。メタは利用者が管理できる仕組みがあるとした。",
+     "src": [
+      {
+       "name": "Let's Data Science",
+       "url": "https://letsdatascience.com/news/california-man-sues-meta-alleging-muse-ai-agent-read-signal-c87e0ff9"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "text": "メタがインドでミューズの提供を開始。まずiPhone向けで、Android版は後から出すとした。",
+     "src": [
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/meta-launches-muse-ai-agent-india/"
       }
      ]
     }
@@ -1046,7 +1086,7 @@
    {
     "source": "pace-frontier",
     "target": "メタ",
-    "date": "2026-12-16"
+    "date": "2026-12-04"
    },
    {
     "source": "meta-muse",
